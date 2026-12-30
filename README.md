@@ -1,7 +1,9 @@
 # Tool
 - [7-Zip](https://www.7-zip.org/download.html)
 - [LocalSend](https://github.com/localsend/localsend)
-- [NotepadNext](https://github.com/dail8859/NotepadNext)
+- [Winc](https://github.com/DEEIX-AI/winc)
+- [Argus](https://github.com/Ray-lea/Argus)
+- [Arke](https://github.com/Koimsurai/Arke)
 - [Everything](https://www.voidtools.com/downloads/)
 - [IrfanView](https://www.irfanview.com/64bit.htm)
 - [Sumatra PDF](https://www.sumatrapdfreader.org/download-free-pdf-viewer)
