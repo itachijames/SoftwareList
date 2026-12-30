@@ -32,7 +32,6 @@
 - [Windows Terminal](https://github.com/microsoft/terminal)
 - [MobaXterm](https://mobaxterm.mobatek.net/download.html)
 - [DBX](https://github.com/t8y2/dbx)
-- [Redis](https://redis.io/download)
 - [Redis Insight](https://github.com/redis/RedisInsight)
 - [Bruno](https://github.com/usebruno/bruno)
 - [Wireshark](https://www.wireshark.org/download.html)
@@ -43,7 +42,6 @@
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/download)
 - [CMake](https://cmake.org/download)
 - [Docker](https://www.docker.com/get-started)
-- [Unity](https://store.unity.com/download-nuo)
 - [ROS](http://wiki.ros.org/melodic/Installation)
 - [ILSpy](https://github.com/icsharpcode/ILSpy)
 
